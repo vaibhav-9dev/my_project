@@ -1,2 +1,4 @@
-# my_project
-This is a monster-hunter game
+//This is a monster hunter game and also with accounts
+#include <stdio.h>
+int main(){
+
